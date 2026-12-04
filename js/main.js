@@ -323,6 +323,7 @@
 
     const buttons = selector.querySelectorAll(".region-btn");
     const routes = document.querySelectorAll(".route-line");
+    const regions = document.querySelectorAll(".map-region");
 
     function selectRegion(key) {
       const item = data[key];
@@ -333,11 +334,23 @@
         const active = key === "papua" ? r === "papua" || r === "maluku" : r === key;
         line.classList.toggle("highlighted", active);
       });
+      regions.forEach((reg) => {
+        const mr = reg.getAttribute("data-map-region");
+        const active = key === "papua" ? mr === "papua" || mr === "maluku" : mr === key;
+        reg.classList.toggle("active-region", active);
+      });
       infoBox.innerHTML = `<strong>${item.title}</strong><span>${item.desc}</span>`;
     }
 
     buttons.forEach((btn) => {
       btn.addEventListener("click", () => selectRegion(btn.getAttribute("data-region")));
+    });
+
+    regions.forEach((reg) => {
+      reg.addEventListener("click", () => {
+        const target = reg.getAttribute("data-click-region");
+        if (target) selectRegion(target);
+      });
     });
 
     selectRegion("jawa");
