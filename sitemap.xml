@@ -1,9 +1,157 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dynajayateknik.web.id/</loc>
     <lastmod>2026-12-04</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/logo-dyna.png</image:loc>
+      <image:title>Logo CV Dyna Jaya Teknik - Bengkel Bubut dan Milling Buduran Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/hero-machining.jpg</image:loc>
+      <image:title>Bengkel Bubut Presisi CV Dyna Jaya Teknik Sidoarjo</image:title>
+    </image:image>
+
+    <!-- As, Poros & Hidrolik -->
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/rangkaian-as-knurling-dan-pasak.jpg</image:loc>
+      <image:title>Rangkaian As Knurling dan Alur Pasak Presisi - CV Dyna Jaya Teknik Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/as-penghubung-ulir-baja.jpg</image:loc>
+      <image:title>Jasa Bubut As Penghubung Ulir Baja - Buduran Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/as-hidrolik-1-5-meter.jpg</image:loc>
+      <image:title>Pembuatan As Hidrolik Panjang 1,5 Meter - CV Dyna Jaya Teknik</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/silinder-hidrolik-industri.jpg</image:loc>
+      <image:title>Pembuatan Unit Silinder Hidrolik Industri Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/as-bertingkat-presisi.jpg</image:loc>
+      <image:title>Jasa Bubut As Bertingkat dan Alur Bearing Presisi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/as-eksentrik-mesin.jpg</image:loc>
+      <image:title>Bubut Poros As Eksentrik Mesin Industri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/as-dan-poros/roller-polyurethane-as-baja.jpg</image:loc>
+      <image:title>Roller Polyurethane PU dan As Baja Conveyor</image:title>
+    </image:image>
+
+    <!-- Bushing, Ulir & Plendes -->
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/bushing-bronze-dan-as-baja.jpg</image:loc>
+      <image:title>Pembuatan Bushing Bronze dan As Baja Presisi Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/bushing-bronze-berulir.jpg</image:loc>
+      <image:title>Bushing Bronze Berulir Presisi CV Dyna Jaya Teknik</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/plendes-stainless-steel.jpg</image:loc>
+      <image:title>Bubut Plendes Flange Stainless Steel Food Grade Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/bushing-bos-pompa-baja.jpg</image:loc>
+      <image:title>Produksi Bos Pompa dan Flanged Bushing Baja</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/baut-mur-ulir-profil-trapesium.jpg</image:loc>
+      <image:title>Jasa Bubut Baut dan Mur Ulir Profil Trapesium Sesuai Gambar Teknik</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/mur-pendorong-ulir-trapesium.jpg</image:loc>
+      <image:title>Pembuatan Mur dan Poros Pendorong Ulir Berat</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/nozel-tirus-berulir-baja.jpg</image:loc>
+      <image:title>Bubut Nozel Tirus Berulir Mesin Industri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/bushing-dan-ulir/ring-seal-aluminium-berulir.jpg</image:loc>
+      <image:title>Jasa Bubut Ring Seal Aluminium Berulir Presisi</image:title>
+    </image:image>
+
+    <!-- Milling, Molding & Bodi Mesin -->
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/bodi-pelat-mesin-milling.jpg</image:loc>
+      <image:title>Jasa Milling Frais Bodi dan Pelat Dudukan Mesin Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/paket-komponen-molding-dan-jig.jpg</image:loc>
+      <image:title>Pembuatan Paket Komponen Molding dan Jig Presisi</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/bantalan-dudukan-mesin-berat.jpg</image:loc>
+      <image:title>Milling Bantalan dan Dudukan Mesin Berat Baja</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/joint-penghubung-clevis-baja.jpg</image:loc>
+      <image:title>Pembuatan Joint Penghubung Clevis Baja Berulir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/komponen-blok-milling-custom.jpg</image:loc>
+      <image:title>Jasa Milling Komponen Blok Mesin Custom Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/tangki-tabung-stainless-berulir.jpg</image:loc>
+      <image:title>Fabrikasi Tabung dan Manifold Stainless Berulir</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/milling-dan-molding/desain-3d-ketel-hopper-industri.jpg</image:loc>
+      <image:title>Desain 3D Ketel dan Hopper Industri CV Dyna Jaya Teknik</image:title>
+    </image:image>
+
+    <!-- Teflon, Nylon & Polyurethane -->
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/teflon-dan-pu/bushing-teflon-ptfe.jpg</image:loc>
+      <image:title>Jasa Bubut Bushing Teflon PTFE dan POM Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/teflon-dan-pu/seal-ring-teflon-ptfe.jpg</image:loc>
+      <image:title>Pembuatan Ring Seal Teflon PTFE Tahan Panas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/teflon-dan-pu/bola-teflon-industri.jpg</image:loc>
+      <image:title>Bubut Bola Teflon PTFE Custom Katup Industri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/teflon-dan-pu/blok-polyurethane-milling.jpg</image:loc>
+      <image:title>Jasa Milling Blok Polyurethane PU Custom</image:title>
+    </image:image>
+
+    <!-- Pulley, Sprocket, Pisau & Sparepart -->
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/transmisi-dan-pisau/aneka-sparepart-mesin-presisi.jpg</image:loc>
+      <image:title>Pembuatan Aneka Sparepart Mesin Industri Presisi Kirim Seluruh Indonesia</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/transmisi-dan-pisau/pulley-v-belt-multi-alur.jpg</image:loc>
+      <image:title>Jasa Bubut Pulley V-Belt Multi-Alur dan Alur Pasak Sidoarjo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/transmisi-dan-pisau/sprocket-cakram-penggerak.jpg</image:loc>
+      <image:title>Pembuatan Sprocket dan Cakram Penggerak Mesin</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/transmisi-dan-pisau/holder-pisau-potong-kardus.jpg</image:loc>
+      <image:title>Pembuatan Holder Pisau Mesin Potong Kardus Slitter</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/transmisi-dan-pisau/pisau-cutting-slitter-industri.jpg</image:loc>
+      <image:title>Pembuatan Pisau Cutting dan Slitter Industri</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dynajayateknik.web.id/assets/image/transmisi-dan-pisau/bubut-rekondisi-dekrup-kopling.jpg</image:loc>
+      <image:title>Jasa Bubut Rekondisi Dekrup Kopling dan Flywheel Sidoarjo</image:title>
+    </image:image>
   </url>
 </urlset>
